@@ -2,8 +2,8 @@
 
 ### 안녕하세요, 치킨무에요
 
-백엔드와 도구를 중심으로 만드는 개발자입니다.  
-TypeScript · Rust · Python · Go로 API, 자동화, 백엔드개발을 주로 다룹니다.
+백엔드와 여러 도구들을 중심으로 만드는 개발자(학생)입니다.  
+TypeScript · Python · Rust 로 API, 자동화, 백엔드개발을 주로 다룹니다.
 
 <img src="https://skillicons.dev/icons?i=ts,rust,python,go,fastapi,postgres,docker&theme=light" alt="skills" />
 
@@ -19,6 +19,7 @@ TypeScript · Rust · Python · Go로 API, 자동화, 백엔드개발을 주로 
 
 지금까지 만든 것들(중에 보여줄만한거)
 
+- [**Auris**](https://github.com/sedipsek/auris) — GPT 6.3 Astra와 Gemini 4 Neon을 활용한 자동 채보 MCP 및 워크플로우
 - [**report_coach**](https://github.com/sedipsek/report_coach) — 과학전람회 탐구 보고서 RAG 검색, AI 채팅, 탐구 코치
 - [**gotoshare**](https://github.com/sedipsek/gotoshare) — LAN에서 쓰는 Go 기반 P2P 파일 공유 CLI *(WIP)* <- 완성안됨
 
